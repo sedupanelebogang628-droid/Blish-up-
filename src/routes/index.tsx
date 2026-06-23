@@ -215,6 +215,7 @@ function Index() {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer */}
       <footer className="px-6 py-12 border-t border-white/5">
