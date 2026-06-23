@@ -67,6 +67,27 @@ function Index() {
         </div>
       </section>
 
+      {/* Free Access CTA */}
+      <section className="px-6 py-6 grid gap-3">
+        <Link
+          to="/classes"
+          className="block bg-zinc-900/60 border border-accent/30 rounded-2xl p-5 hover:border-accent transition-colors"
+        >
+          <p className="font-mono text-[10px] uppercase tracking-widest text-accent mb-1">Free · All Ages</p>
+          <h3 className="font-bold text-lg mb-1">YouTube Advice & Marketing Classes</h3>
+          <p className="text-zinc-400 text-xs">Log in with Google to unlock the full library →</p>
+        </Link>
+        <Link
+          to={user ? "/submit" : "/auth"}
+          className="block bg-zinc-900/60 border border-primary/30 rounded-2xl p-5 hover:border-primary transition-colors"
+        >
+          <p className="font-mono text-[10px] uppercase tracking-widest text-primary mb-1">Get Rated</p>
+          <h3 className="font-bold text-lg mb-1">Submit Your Video for Honest Staff Feedback</h3>
+          <p className="text-zinc-400 text-xs">Drop a link, get a real 1–5 rating and strong notes →</p>
+        </Link>
+      </section>
+
+
       {/* Resource Hub */}
       <section id="resources" className="px-6 py-10 scroll-mt-20">
         <div className="flex justify-between items-end mb-6">
