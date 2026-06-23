@@ -43,6 +43,7 @@ function Index() {
         </div>
       </nav>
 
+      <main>
       {/* Hero */}
       <section className="px-6 pt-12 pb-8">
         <h1 className="font-display text-5xl uppercase leading-[0.9] tracking-tighter text-balance animate-in">
