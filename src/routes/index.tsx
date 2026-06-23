@@ -244,7 +244,7 @@ function Index() {
           </div>
         </div>
 
-        <p className="mt-12 font-mono text-[8px] text-zinc-600 uppercase">© 2026 Blish-up System</p>
+        <p className="mt-12 font-mono text-[10px] text-zinc-400 uppercase">© 2026 Blish-up System</p>
       </footer>
 
       {/* Chat Widget */}
