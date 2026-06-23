@@ -1,0 +1,11 @@
+# Blish-up
+
+> Blish-up empowers content creators with motivation, consistency tips, free YouTube and marketing classes, and honest video feedback from staff.
+
+Blish-up is a creator-focused platform offering free educational resources, a video submission and feedback system, live booking with mentors, and a premium membership tier. Family friendly, no age restrictions.
+
+## Pages
+
+- [Home](/): Overview of Blish-up, resources, booking, and premium tier.
+- [Classes](/classes): Free YouTube growth and marketing classes (login required).
+- [Submit](/submit): Submit a video for honest staff feedback and ratings.
