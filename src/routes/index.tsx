@@ -1,5 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
+import { useAuth } from "@/hooks/use-auth";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -16,6 +17,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   const [chatOpen, setChatOpen] = useState(false);
   const [selectedSlot, setSelectedSlot] = useState<string | null>("14:00");
+  const { user } = useAuth();
 
   const slots = [
     { time: "10:00", available: true },
@@ -31,8 +33,13 @@ function Index() {
       {/* Header */}
       <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-white/5 px-4 py-3 flex justify-between items-center">
         <div className="font-display text-xl tracking-tighter uppercase text-primary italic">Blish-up</div>
-        <div className="text-[10px] font-mono bg-accent/10 text-accent px-2 py-1 rounded border border-accent/20">
-          LIVE_STRATEGY_R10
+        <div className="flex items-center gap-2">
+          <Link to="/classes" className="text-[11px] font-bold uppercase tracking-wide text-zinc-300 hover:text-foreground px-2 py-1">Classes</Link>
+          {user ? (
+            <Link to="/submit" className="text-[10px] font-bold uppercase bg-accent text-background px-3 py-1.5 rounded-md">Submit</Link>
+          ) : (
+            <Link to="/auth" className="text-[10px] font-bold uppercase bg-accent text-background px-3 py-1.5 rounded-md">Log in</Link>
+          )}
         </div>
       </nav>
 
@@ -59,6 +66,27 @@ function Index() {
           </a>
         </div>
       </section>
+
+      {/* Free Access CTA */}
+      <section className="px-6 py-6 grid gap-3">
+        <Link
+          to="/classes"
+          className="block bg-zinc-900/60 border border-accent/30 rounded-2xl p-5 hover:border-accent transition-colors"
+        >
+          <p className="font-mono text-[10px] uppercase tracking-widest text-accent mb-1">Free · All Ages</p>
+          <h3 className="font-bold text-lg mb-1">YouTube Advice & Marketing Classes</h3>
+          <p className="text-zinc-400 text-xs">Log in with Google to unlock the full library →</p>
+        </Link>
+        <Link
+          to={user ? "/submit" : "/auth"}
+          className="block bg-zinc-900/60 border border-primary/30 rounded-2xl p-5 hover:border-primary transition-colors"
+        >
+          <p className="font-mono text-[10px] uppercase tracking-widest text-primary mb-1">Get Rated</p>
+          <h3 className="font-bold text-lg mb-1">Submit Your Video for Honest Staff Feedback</h3>
+          <p className="text-zinc-400 text-xs">Drop a link, get a real 1–5 rating and strong notes →</p>
+        </Link>
+      </section>
+
 
       {/* Resource Hub */}
       <section id="resources" className="px-6 py-10 scroll-mt-20">
