@@ -93,6 +93,7 @@ function SubmitPage() {
         <Link to="/classes" className="text-xs text-zinc-400 hover:text-foreground">Classes</Link>
       </nav>
 
+      <main>
       <section className="px-6 pt-10 pb-6">
         <p className="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">Strong · Honest · Free</p>
         <h1 className="font-display text-4xl uppercase leading-[0.9] tracking-tighter">
@@ -179,6 +180,7 @@ function SubmitPage() {
           </div>
         )}
       </section>
+      </main>
     </div>
   );
 }
