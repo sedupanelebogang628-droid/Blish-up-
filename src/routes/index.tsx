@@ -1,5 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
+import { useAuth } from "@/hooks/use-auth";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -16,6 +17,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   const [chatOpen, setChatOpen] = useState(false);
   const [selectedSlot, setSelectedSlot] = useState<string | null>("14:00");
+  const { user } = useAuth();
 
   const slots = [
     { time: "10:00", available: true },
@@ -31,8 +33,13 @@ function Index() {
       {/* Header */}
       <nav className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-white/5 px-4 py-3 flex justify-between items-center">
         <div className="font-display text-xl tracking-tighter uppercase text-primary italic">Blish-up</div>
-        <div className="text-[10px] font-mono bg-accent/10 text-accent px-2 py-1 rounded border border-accent/20">
-          LIVE_STRATEGY_R10
+        <div className="flex items-center gap-2">
+          <Link to="/classes" className="text-[11px] font-bold uppercase tracking-wide text-zinc-300 hover:text-foreground px-2 py-1">Classes</Link>
+          {user ? (
+            <Link to="/submit" className="text-[10px] font-bold uppercase bg-accent text-background px-3 py-1.5 rounded-md">Submit</Link>
+          ) : (
+            <Link to="/auth" className="text-[10px] font-bold uppercase bg-accent text-background px-3 py-1.5 rounded-md">Log in</Link>
+          )}
         </div>
       </nav>
 
