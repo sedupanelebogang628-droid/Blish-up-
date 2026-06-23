@@ -43,6 +43,7 @@ function Index() {
         </div>
       </nav>
 
+      <main>
       {/* Hero */}
       <section className="px-6 pt-12 pb-8">
         <h1 className="font-display text-5xl uppercase leading-[0.9] tracking-tighter text-balance animate-in">
@@ -214,6 +215,7 @@ function Index() {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer */}
       <footer className="px-6 py-12 border-t border-white/5">
@@ -242,7 +244,7 @@ function Index() {
           </div>
         </div>
 
-        <p className="mt-12 font-mono text-[8px] text-zinc-600 uppercase">© 2026 Blish-up System</p>
+        <p className="mt-12 font-mono text-[10px] text-zinc-400 uppercase">© 2026 Blish-up System</p>
       </footer>
 
       {/* Chat Widget */}

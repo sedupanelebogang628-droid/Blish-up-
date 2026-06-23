@@ -80,6 +80,7 @@ function ClassesPage() {
         </div>
       </nav>
 
+      <main>
       <section className="px-6 pt-10 pb-6">
         <p className="font-mono text-[10px] uppercase tracking-widest text-accent mb-2">100% Free · All Ages</p>
         <h1 className="font-display text-4xl uppercase leading-[0.9] tracking-tighter">
@@ -106,6 +107,7 @@ function ClassesPage() {
           </article>
         ))}
       </section>
+      </main>
     </div>
   );
 }
