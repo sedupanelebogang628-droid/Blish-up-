@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blishup-creator-boost.lovable.app/sitemap.xml
